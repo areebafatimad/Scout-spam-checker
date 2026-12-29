@@ -1,0 +1,6 @@
+{
+  "name": "Scout: Spam Checker",
+  "description": "Paste a suspicious text message to check if it looks like spam or a scam, learn why, and know what to do next.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,601 @@
+﻿label,text,source,has_link,has_money_word,has_urgent_word,has_currency,asks_to_call_or_text,asks_to_click_or_claim,asks_private_details
+spam,URGENT! We are trying to contact you. Last weekends draw shows that you have won a £900 prize GUARANTEED. Call 09061701939. Claim code S89. Valid 12hrs only,real_sms,0,1,1,1,1,1,0
+spam,"Double mins and txts 4 6months FREE Bluetooth on Orange. Available on Sony, Nokia Motorola phones. Call MobileUpd8 on 08000839402 or call2optout/N9DX",real_sms,0,1,0,0,1,0,0
+spam,Send a logo 2 ur lover - 2 names joined by a heart. Txt LOVE NAME1 NAME2 MOBNO eg LOVE ADAM EVE 07123456789 to 87077 Yahoo! POBox36504W45WQ TxtNO 4 no ads 150p,real_sms,0,0,0,0,1,0,0
+spam,You have won a Nokia 7250i. This is what you get when you win our FREE auction. To take part send Nokia to 86021 now. HG/Suite342/2Lands Row/W1JHL 16+ ,real_sms,0,1,1,0,0,0,0
+ham,Your Crescent Bank OTP is 642109. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+spam,"Think ur smart ? Win £200 this week in our weekly quiz, text PLAY to 85222 now!T&Cs WinnersClub PO BOX 84, M26 3UZ. 16+. GBP1.50/week",real_sms,0,1,1,1,1,0,0
+ham,"When I was born, GOD said, ""Oh No! Another IDIOT"". When you were born, GOD said, ""OH No! COMPETITION"". Who knew, one day these two will become FREINDS FOREVER!",real_sms,0,0,0,0,0,0,0
+spam,Win a £1000 cash prize or a prize worth £5000,real_sms,0,1,0,1,0,0,0
+spam,Join the UK's horniest Dogging service and u can have sex 2nite!. Just sign up and follow the instructions. Txt ENTRY to 69888 now! Nyt.EC2A.3LP.msg@150p,real_sms,0,0,1,0,1,0,0
+ham,This girl does not stay in bed. This girl doesn't need recovery time. Id rather pass out while having fun then be cooped up in bed,real_sms,0,0,0,0,0,0,0
+ham,Great! I shoot big loads so get ready!,real_sms,0,0,0,0,0,0,0
+ham,We are okay. Going to sleep now. Later,real_sms,0,0,1,0,0,0,0
+ham,Your ChatNest password was changed successfully. Ref 112455.,made_up,0,0,0,0,0,0,1
+spam,Congratulations U can claim 2 VIP row A Tickets 2 C Blu in concert in November or Blu gift guaranteed Call 09061104276 to claim TS&Cs www.smsco.net cost£3.75max ,real_sms,1,1,0,1,1,1,0
+ham,Payment of AED 7 to StreamBox was successful. Ref 183551.,made_up,0,1,0,1,0,0,0
+spam,Promotion Number: 8714714 - UR awarded a City Break and could WIN a £200 Summer Shopping spree every WK. Txt STORE to 88039 . SkilGme. TsCs087147403231Winawk!Age16 £1.50perWKsub,real_sms,0,1,0,1,1,0,0
+spam,T-Mobile customer you may now claim your FREE CAMERA PHONE upgrade & a pay & go sim card for your loyalty. Call on 0845 021 3680.Offer ends 28thFeb.T&C's apply,real_sms,0,1,1,0,1,1,1
+spam,Your Falcon Trust Bank KYC has expired. Send your card number and OTP before midnight to avoid blocking.,made_up,0,0,0,0,0,0,1
+ham,She doesnt need any test.,real_sms,0,0,0,0,0,0,0
+spam,U have a secret admirer who is looking 2 make contact with U-find out who they R*reveal who thinks UR so special-call on 09058094599,real_sms,0,0,0,0,1,0,0
+ham,MAYBE IF YOU WOKE UP BEFORE FUCKING 3 THIS WOULDN'T BE A PROBLEM.,real_sms,0,0,0,0,0,0,0
+ham,No let me do the math. Your not good at it.,real_sms,0,0,0,0,0,0,0
+spam,Bloomberg -Message center +447797706009 Why wait? Apply for your future http://careers. bloomberg.com,real_sms,1,0,0,0,0,0,0
+spam,FreeMsg: Txt: CALL to No: 86888 & claim your reward of 3 hours talk time to use from your phone now! Subscribe6GBP/mnth inc 3hrs 16 stop?txtStop,real_sms,0,1,1,0,1,1,0
+spam,QuickShip: your parcel is on hold. Click http://parcel-fee.example to pay AED 49 with your card.,made_up,1,1,0,1,0,1,1
+ham,Allo! We have braved the buses and taken on the trains and triumphed. I mean we‘re in b‘ham. Have a jolly good rest of week,real_sms,0,0,0,0,0,0,0
+spam,Your Nova Bank account will close today. Verify your password at http://parcel-fee.example,made_up,1,0,1,0,0,0,1
+ham,Now got tv 2 watch meh? U no work today?,real_sms,0,0,1,0,0,0,0
+spam,Thanks for the Vote. Now sing along with the stars with Karaoke on your mobile. For a FREE link just reply with SING now.,real_sms,0,1,1,0,1,0,0
+ham,Your Nova Bank OTP is 379560. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+spam,Your Crescent Bank account will close before midnight. Verify your password at http://account-help.example,made_up,1,0,0,0,0,0,1
+ham,Fuck cedar key and fuck her (come over anyway tho),real_sms,0,0,0,0,0,0,0
+ham,Your Blue Palm Bank OTP is 929882. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+spam,"FreeMsg: Claim ur 250 SMS messages-Text OK to 84025 now!Use web2mobile 2 ur mates etc. Join Txt250.com for 1.50p/wk. T&C BOX139, LA32WU. 16 . Remove txtX or stop",real_sms,1,0,1,0,1,1,0
+spam,"500 New Mobiles from 2004, MUST GO! Txt: NOKIA to No: 89545 & collect yours today!From ONLY £1 www.4-tc.biz 2optout 087187262701.50gbp/mtmsg18",real_sms,1,1,1,1,1,0,0
+ham,"Please verify the project report before Saturday, I sent it to your email.",made_up,0,0,0,0,0,0,1
+ham,"V-aluable. A-ffectionate. L-oveable. E-ternal. N-oble. T-ruthful. I-ntimate. N-atural. E-namous. Happy ""VALENTINES DAY"" in advance",real_sms,0,0,0,0,0,0,0
+ham,"I wasn't well babe, i have swollen glands at my throat ... What did you end up doing ?",real_sms,0,0,0,0,0,0,0
+spam,SwiftBox: your parcel is on hold. Click http://gift-claim.example to pay AED 3.50 with your card.,made_up,1,1,0,1,0,1,1
+spam,Marvel Mobile Play the official Ultimate Spider-man game (£4.50) on ur mobile right now. Text SPIDER to 83338 for the game & we ll send u a FREE 8Ball wallpaper,real_sms,0,1,1,1,1,0,0
+spam,okmail: Dear Dave this is your final notice to collect your 4* Tenerife Holiday or #5000 CASH award! Call 09061743806 from landline. TCs SAE Box326 CW25WX 150ppm,real_sms,0,1,0,0,1,0,0
+ham,Me too! Have a lovely night xxx,real_sms,0,0,0,0,0,0,0
+spam,I'd like to tell you my deepest darkest fantasies. Call me 09094646631 just 60p/min. To stop texts call 08712460324 (nat rate),real_sms,0,0,0,0,1,0,0
+ham,Payment of AED 3.50 to PayMate was successful. Ref 628206.,made_up,0,1,0,1,0,0,0
+ham,"I changed the wifi password, will tell you when you get home Saturday.",made_up,0,0,0,0,0,0,1
+spam,Nova Bank officer here. Share the OTP on your phone now so we can stop a fraud payment.,made_up,0,0,1,0,0,0,1
+spam,"FreeMSG You have been awarded a FREE mini DIGITAL CAMERA, just reply SNAP to collect your prize! (quizclub Opt out? Stop 80122300p/wk SP:RWM Ph:08704050406)",real_sms,0,1,0,0,1,0,0
+ham,"To the wonderful Okors, have a great month. We cherish you guys and wish you well each day. MojiBiola",real_sms,0,0,0,0,0,0,0
+spam,22 days to kick off! For Euro2004 U will be kept up to date with the latest news and results daily. To be removed send GET TXT STOP to 83222,real_sms,0,0,0,0,1,0,0
+spam,88066 FROM 88066 LOST 3POUND HELP,real_sms,0,0,0,0,0,0,0
+ham,Dear :-/ why you mood off. I cant drive so i brother to drive,real_sms,0,0,0,0,0,0,0
+ham,Your StreamBox password was changed successfully. Ref 945781.,made_up,0,0,0,0,0,0,1
+spam,You won AED 500! Click http://account-help.example to claim and enter your bank details.,made_up,1,1,0,1,0,1,1
+spam,Ur cash-balance is currently 500 pounds - to maximize ur cash-in now send GO to 86688 only 150p/msg. CC 08718720201 HG/Suite342/2Lands Row/W1J6HL,real_sms,0,1,1,0,0,0,0
+spam,For taking part in our mobile survey yesterday! You can now have 500 texts 2 use however you wish. 2 get txts just send TXT to 80160 T&C www.txt43.com 1.50p,real_sms,1,0,1,0,1,0,0
+spam,Your Crescent Bank account will close within 2 hours. Verify your password at http://verify-now.example,made_up,1,0,1,0,0,0,1
+ham,Payment of AED 7 to ChatNest was successful. Ref 955623.,made_up,0,1,0,1,0,0,0
+ham,Ya it came a while ago,real_sms,0,0,0,0,0,0,0
+spam,"Thanks for your ringtone order, reference number X49. Your mobile will be charged 4.50. Should your tone not arrive please call customer services 09065989182. From: [colour=red]text[/colour]TXTstar",real_sms,0,0,0,0,1,0,0
+ham,"My painful personal thought- ""I always try to keep everybody happy all the time. But nobody recognises me when i am alone""",real_sms,0,0,0,0,0,0,0
+spam,You won't believe it but it's true. It's Incredible Txts! Reply G now to learn truly amazing things that will blow your mind. From O2FWD only 18p/txt,real_sms,0,1,1,0,1,0,0
+ham,Nt joking seriously i told,real_sms,0,0,0,0,0,0,0
+ham,Can you let me know details of fri when u find out cos I'm not in tom or fri. mentionned chinese. Thanks,real_sms,0,0,0,0,0,0,0
+spam,"Win the newest Harry Potter and the Order of the Phoenix (Book 5) reply HARRY, answer 5 questions - chance to be the first among readers!",real_sms,0,1,0,0,1,0,0
+spam,"Dear customer, reply with the OTP we sent you to keep your ShopEasy account active.",made_up,0,0,0,0,1,0,1
+ham,"(And my man carlos is definitely coming by mu tonight, no excuses)",real_sms,0,0,0,0,0,0,0
+ham,"Blue Palm Bank: AED 3.50 was spent on your card. If this was not you, call the number on your card.",made_up,0,1,0,1,1,0,1
+spam,Your Crescent Bank KYC has expired. Send your card number and OTP within 2 hours to avoid blocking.,made_up,0,0,0,0,0,0,1
+spam,"Congrats! 1 year special cinema pass for 2 is yours. call 09061209465 now! C Suprman V, Matrix3, StarWars3, etc all 4 FREE! bx420-ip4-5we. 150pm. Dont miss out!",real_sms,0,1,1,0,1,0,0
+spam,YOU HAVE WON! As a valued Vodafone customer our computer has picked YOU to win a £150 prize. To collect is easy. Just call 09061743386 ,real_sms,0,1,0,1,1,0,0
+ham,"If you're still up, maybe leave the credit card so I can get gas when I get back like he told me to",real_sms,0,0,0,0,0,0,1
+ham,"Dear friends, sorry for the late information. Today is the birthday of our loving Ar.Praveesh. for more details log on to face book and see. Its his number + &lt;#&gt; . Dont miss a delicious treat.",real_sms,0,0,1,0,0,0,0
+ham,No break time one... How... I come out n get my stuff fr ü?,real_sms,0,0,0,0,0,0,0
+ham,Your ShopEasy password was changed successfully. Ref 827123.,made_up,0,0,0,0,0,0,1
+spam,"You have won ?1,000 cash or a ?2,000 prize! To claim, call09050000327. T&C: RSTM, SW7 3SS. 150ppm",real_sms,0,1,0,0,0,1,0
+ham,Payment of AED 7 to ChatNest was successful. Ref 647544.,made_up,0,1,0,1,0,0,0
+ham,Your Blue Palm Bank OTP is 136501. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+ham,"Mah b, I'll pick it up tomorrow",real_sms,0,0,0,0,0,0,0
+spam,Free video camera phones with Half Price line rental for 12 mths and 500 cross ntwk mins 100 txts. Call MobileUpd8 08001950382 or Call2OptOut/674&,real_sms,0,1,0,0,1,0,0
+ham,"Crescent Bank: AED 12 was spent on your card. If this was not you, call the number on your card.",made_up,0,1,0,1,1,0,1
+spam,URGENT! Your Mobile number has been awarded with a £2000 prize GUARANTEED. Call 09058094454 from land line. Claim 3030. Valid 12hrs only,real_sms,0,1,1,1,1,1,0
+spam,"URGENT!! Your 4* Costa Del Sol Holiday or £5000 await collection. Call 09050090044 Now toClaim. SAE, TC s, POBox334, Stockport, SK38xh, Cost£1.50/pm, Max10mins",real_sms,0,1,1,1,1,0,0
+ham,Ya srsly better than yi tho,real_sms,0,0,0,0,0,0,0
+spam,Want 2 get laid tonight? Want real Dogging locations sent direct 2 ur mob? Join the UK's largest Dogging Network bt Txting GRAVEL to 69888! Nt. ec2a. 31p.msg@150p,real_sms,0,0,0,0,0,0,0
+spam,1000's of girls many local 2 u who r virgins 2 this & r ready 2 4fil ur every sexual need. Can u 4fil theirs? text CUTE to 69911(£1.50p. m),real_sms,0,1,0,1,1,0,0
+spam,PRIVATE! Your 2004 Account Statement for 078498****7 shows 786 unredeemed Bonus Points. To claim call 08719180219 Identifier Code: 45239 Expires 06.05.05,real_sms,0,0,1,0,1,1,0
+ham,No that just means you have a fat head,real_sms,0,0,0,0,0,0,0
+spam,"Refund of AED 2,500 approved. Visit http://secure-check.example and submit your card details within 24 hours.",made_up,1,1,0,1,0,1,1
+ham,Sounds great! Are you home now?,real_sms,0,0,1,0,0,0,0
+spam,"Latest News! Police station toilet stolen, cops have nothing to go on!",real_sms,0,0,0,0,0,0,0
+ham,"Em, its olowoyey@ usc.edu have a great time in argentina. Not sad about secretary, everything is a blessing",real_sms,0,0,0,0,0,0,0
+spam,Dear U've been invited to XCHAT. This is our final attempt to contact u! Txt CHAT to 86688 150p/MsgrcvdHG/Suite342/2Lands/Row/W1J6HL LDN 18 yrs,real_sms,0,0,0,0,1,0,0
+ham,Dis is yijue. I jus saw ur mail. In case huiming havent sent u my num. Dis is my num.,real_sms,0,0,0,0,0,0,0
+ham,"Falcon Trust Bank: AED 12 was spent on your card. If this was not you, call the number on your card.",made_up,0,1,0,1,1,0,1
+ham,"Blue Palm Bank: AED 25 was spent on your card. If this was not you, call the number on your card.",made_up,0,1,0,1,1,0,1
+ham,Ü got wat to buy tell us then ü no need to come in again.,real_sms,0,0,0,0,0,0,0
+ham,Hi good mornin.. Thanku wish u d same..,real_sms,0,0,0,0,0,0,0
+ham,Your Falcon Trust Bank OTP is 486787. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+ham,Congrats kano..whr s the treat maga?,real_sms,0,0,0,0,0,0,0
+ham,Payment of AED 49 to ShopEasy was successful. Ref 621496.,made_up,0,1,0,1,0,0,0
+ham,Oi when you gonna ring,real_sms,0,0,0,0,0,0,0
+spam,FREE entry into our £250 weekly comp just send the word WIN to 80086 NOW. 18 T&C www.txttowin.co.uk,real_sms,1,1,1,1,0,0,0
+ham,Ok i shall talk to him,real_sms,0,0,0,0,0,0,0
+spam,SwiftBox: your parcel is on hold. Click http://account-help.example to pay AED 12 with your card.,made_up,1,1,0,1,0,1,1
+spam,Knock Knock Txt whose there to 80082 to enter r weekly draw 4 a £250 gift voucher 4 a store of yr choice. T&Cs www.tkls.com age16 to stoptxtstop£1.50/week,real_sms,1,1,0,1,1,0,0
+ham,"New Theory: Argument wins d SITUATION, but loses the PERSON. So dont argue with ur friends just.. . . . kick them &amp; say, I'm always correct.!",real_sms,0,0,0,0,0,0,0
+ham,Your Falcon Trust Bank OTP is 971669. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+ham,QuickShip: your parcel 554075 will arrive Sunday. No action is needed.,made_up,0,0,0,0,0,0,0
+spam,"Job offer: earn AED 1,000 weekly from home. Click http://account-help.example and register your bank account.",made_up,1,1,0,1,0,1,1
+spam,Thanks 4 your continued support Your question this week will enter u in2 our draw 4 £100 cash. Name the NEW US President? txt ans to 80082,real_sms,0,1,0,1,1,0,0
+spam,Hello. We need some posh birds and chaps to user trial prods for champneys. Can i put you down? I need your address and dob asap. Ta r,real_sms,0,0,0,0,0,0,0
+spam,YOU HAVE WON! As a valued Vodafone customer our computer has picked YOU to win a £150 prize. To collect is easy. Just call 09061743386,real_sms,0,1,0,1,1,0,0
+spam,Natalie (20/F) is inviting you to be her friend. Reply YES-165 or NO-165 See her: www.SMS.ac/u/natalie2k9 STOP? Send STOP FRND to 62468,real_sms,1,0,0,0,1,0,0
+ham,"Hey. What happened? U switch off ur cell d whole day. This isnt good. Now if u do care, give me a call tomorrow.",real_sms,0,0,1,0,1,0,0
+ham,&lt;#&gt; ISH MINUTES WAS 5 MINUTES AGO. WTF.,real_sms,0,0,0,0,0,0,0
+ham,SwiftBox: your parcel 277786 will arrive Thursday. No action is needed.,made_up,0,0,0,0,0,0,0
+spam,"Refund of AED 5,000 approved. Visit http://secure-check.example and submit your card details within 2 hours.",made_up,1,1,0,1,0,1,1
+spam,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min Gsex POBOX 2667 WC1N 3XX,real_sms,0,0,1,0,0,0,0
+ham,Love that holiday Monday feeling even if I have to go to the dentists in an hour,real_sms,0,0,0,0,0,0,0
+ham,Tell me they're female :V how're you throwing in? We're deciding what all to get now,real_sms,0,0,1,0,0,0,0
+ham,Ill be at yours in about 3 mins but look out for me,real_sms,0,0,0,0,0,0,0
+ham,I have 2 docs appointments next week.:/ I'm tired of them shoving stuff up me. Ugh why couldn't I have had a normal body?,real_sms,0,0,0,0,0,0,0
+spam,You are a winner U have been specially selected 2 receive £1000 or a 4* holiday (flights inc) speak to a live operator 2 claim 0871277810910p/min (18+) ,real_sms,0,1,0,1,0,1,0
+spam,"FreeMsg Why haven't you replied to my text? I'm Randy, sexy, female and live local. Luv to hear from u. Netcollex Ltd 08700621170150p per msg reply Stop to end",real_sms,0,0,0,0,1,0,0
+spam,"Your ShopEasy reward of AED 5,000 expires within 24 hours. Claim at http://account-help.example",made_up,1,1,1,1,0,1,0
+spam,"Your ChatNest reward of AED 5,000 expires before midnight. Claim at http://secure-check.example",made_up,1,1,1,1,0,1,0
+spam,<Forwarded from 21870000>Hi - this is your Mailbox Messaging SMS alert. You have 40 matches. Please call back on 09056242159 to retrieve your messages and matches cc100p/min,real_sms,0,0,0,0,1,0,0
+spam,"5 Free Top Polyphonic Tones call 087018728737, National Rate. Get a toppoly tune sent every week, just text SUBPOLY to 81618, £3 per pole. UnSub 08718727870.",real_sms,0,1,0,1,1,0,0
+spam,Falcon Trust Bank: your card is blocked. Click http://secure-check.example and enter your PIN today.,made_up,1,0,1,0,0,1,1
+spam,"You won AED 1,000! Click http://account-help.example to claim and enter your bank details.",made_up,1,1,0,1,0,1,1
+ham,DesertPost: your parcel 921657 will arrive Sunday. No action is needed.,made_up,0,0,0,0,0,0,0
+ham,Can i meet ü at 5.. As 4 where depends on where ü wan 2 in lor..,real_sms,0,0,0,0,0,0,0
+ham,Dad says hurry the hell up,real_sms,0,0,0,0,0,0,0
+spam,"You won AED 2,500! Click http://parcel-fee.example to claim and enter your bank details.",made_up,1,1,0,1,0,1,1
+ham,Your ShopEasy password was changed successfully. Ref 428219.,made_up,0,0,0,0,0,0,1
+spam,"Free msg. Sorry, a service you ordered from 81303 could not be delivered as you do not have sufficient credit. Please top up to receive the service.",real_sms,0,1,0,0,0,0,0
+spam,Your Blue Palm Bank account will close within 24 hours. Verify your password at http://gift-claim.example,made_up,1,0,0,0,0,1,1
+ham,"Yes but i dont care! I need you bad, princess!",real_sms,0,0,0,0,0,0,0
+ham,I'm ok. Will do my part tomorrow,real_sms,0,0,0,0,0,0,0
+ham,Who's there say hi to our drugdealer,real_sms,0,0,0,0,0,0,0
+ham,"Yes, princess. Toledo.",real_sms,0,0,0,0,0,0,0
+spam,The current leading bid is 151. To pause this auction send OUT. Customer Care: 08718726270,real_sms,0,0,0,0,0,0,0
+ham,Hurry home. Soup is DONE!,real_sms,0,0,0,0,0,0,0
+ham,Where u been hiding stranger?,real_sms,0,0,0,0,0,0,0
+spam,"You are being contacted by our dating service by someone you know! To find out who it is, call from a land line 09050000878. PoBox45W2TG150P",real_sms,0,0,0,0,1,0,0
+ham,oh ya... Got hip hop open. Haha i was thinking can go for jazz then zoom to cine... Actually tonight i'm free leh... And there's a kb lesson tonight,real_sms,0,1,0,0,0,0,0
+spam,"Bears Pic Nick, and Tom, Pete and ... Dick. In fact, all types try gay chat with photo upload call 08718730666 (10p/min). 2 stop texts call 08712460324",real_sms,0,0,0,0,1,0,0
+spam,"Refund of AED 1,000 approved. Visit http://verify-now.example and submit your card details before midnight.",made_up,1,1,1,1,0,1,1
+spam,Married local women looking for discreet action now! 5 real matches instantly to your phone. Text MATCH to 69969 Msg cost 150p 2 stop txt stop BCMSFWC1N3XX,real_sms,0,0,1,0,1,0,0
+ham,Also fuck you and your family for going to rhode island or wherever the fuck and leaving me all alone the week I have a new bong &gt;:(,real_sms,0,0,0,0,0,0,0
+ham,Then cant get da laptop? My matric card wif ü lei... ,real_sms,0,0,0,0,0,0,1
+ham,Water logging in desert. Geoenvironmental implications.,real_sms,0,0,0,0,0,0,0
+ham,Am going to take bath ill place the key in window:-),real_sms,0,0,0,0,0,0,0
+spam,"TheMob>Hit the link to get a premium Pink Panther game, the new no. 1 from Sugababes, a crazy Zebra animation or a badass Hoody wallpaper-all 4 FREE!",real_sms,0,1,0,0,0,0,0
+ham,Just got up. have to be out of the room very soon. …. i hadn't put the clocks back til at 8 i shouted at everyone to get up and then realised it was 7. wahay. another hour in bed.,real_sms,0,0,0,0,0,0,0
+ham,Hi..i got the money da:),real_sms,0,0,0,0,0,0,0
+spam,URGENT This is our 2nd attempt to contact U. Your £900 prize from YESTERDAY is still awaiting collection. To claim CALL NOW 09061702893. ACL03530150PM,real_sms,0,1,1,1,1,1,0
+ham,Your ShopEasy password was changed successfully. Ref 495201.,made_up,0,0,0,0,0,0,1
+ham,You will go to walmart. I.ll stay.,real_sms,0,0,0,0,0,0,0
+ham,Whats the staff name who is taking class for us?,real_sms,0,0,0,0,0,0,0
+ham,"I‘ll leave around four, ok?",real_sms,0,0,0,0,0,0,0
+spam,Valentines Day Special! Win over £1000 in our quiz and take your partner on the trip of a lifetime! Send GO to 83600 now. 150p/msg rcvd. CustCare:08718720201,real_sms,0,1,1,1,0,0,0
+ham,U still going to the mall?,real_sms,0,0,0,0,0,0,0
+spam,Your Falcon Trust Bank account will close within 2 hours. Verify your password at http://verify-now.example,made_up,1,0,1,0,0,0,1
+spam,You have an important customer service announcement from PREMIER.,real_sms,0,0,0,0,0,0,0
+ham,"hey, looks like I was wrong and one of the kappa guys numbers is still on my phone, if you want I can text him and see if he's around",real_sms,0,0,0,0,1,0,0
+spam,SMS SERVICES For your inclusive text credits pls gotto www.comuk.net login 3qxj9 unsubscribe with STOP no extra charge help 08702840625 comuk.220cm2 9AE,real_sms,1,0,0,0,1,0,0
+ham,Can you click the link I shared in the class group and check the Monday timetable?,made_up,0,0,0,0,0,1,0
+ham,"Storming msg: Wen u lift d phne, u say ""HELLO"" Do u knw wt is d real meaning of HELLO?? . . . It's d name of a girl..! . . . Yes.. And u knw who is dat girl?? ""Margaret Hello"" She is d girlfrnd f Grahmbell who invnted telphone... . . . . Moral:One can 4get d name of a person, bt not his girlfrnd... G o o d n i g h t . . .@",real_sms,0,0,0,0,0,0,0
+spam,"SMS. ac Blind Date 4U!: Rodds1 is 21/m from Aberdeen, United Kingdom. Check Him out http://img. sms. ac/W/icmb3cktz8r7!-4 no Blind Dates send HIDE",real_sms,1,0,0,0,1,0,0
+spam,8007 25p 4 Alfie Moon's Children in Need song on ur mob. Tell ur m8s. Txt TONE CHARITY to 8007 for nokias or POLY CHARITY for polys :zed 08701417012 profit 2 charity ,real_sms,0,0,0,0,1,0,0
+ham,Your ShopEasy password was changed successfully. Ref 652679.,made_up,0,0,0,0,0,0,1
+spam,"Refund of AED 5,000 approved. Visit http://gift-claim.example and submit your card details within 2 hours.",made_up,1,1,0,1,0,1,1
+ham,Payment of AED 12 to StreamBox was successful. Ref 459954.,made_up,0,1,0,1,0,0,0
+ham,QuickShip: your parcel 542906 will arrive Tuesday. No action is needed.,made_up,0,0,0,0,0,0,0
+ham,QuickShip: your parcel 544350 will arrive Tuesday. No action is needed.,made_up,0,0,0,0,0,0,0
+spam,"Do you realize that in about 40 years, we'll have thousands of old ladies running around with tattoos?",real_sms,0,0,0,0,0,0,0
+spam,"Thanks for your ringtone order, ref number K718. Your mobile will be charged £4.50. Should your tone not arrive please call customer services on 09065069120",real_sms,0,1,0,1,1,0,0
+ham,"Falcon Trust Bank: AED 49 was spent on your card. If this was not you, call the number on your card.",made_up,0,1,0,1,1,0,1
+ham,"K I'll head out in a few mins, see you there",real_sms,0,0,0,0,0,0,0
+ham,Ok no prob,real_sms,0,0,0,0,0,0,0
+spam,Your Crescent Bank account will close within 2 hours. Verify your password at http://secure-check.example,made_up,1,0,0,0,0,0,1
+spam,"You won AED 2,500! Click http://verify-now.example to claim and enter your bank details.",made_up,1,1,1,1,0,1,1
+ham,Your Crescent Bank OTP is 812992. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+ham,This is all just creepy and crazy to me.,real_sms,0,0,0,0,0,0,0
+ham,Anytime lor...,real_sms,0,0,0,0,0,0,0
+spam,You have an important customer service announcement. Call FREEPHONE 0800 542 0825 now!,real_sms,0,0,1,0,1,0,0
+ham,Oh god..taken the teeth?is it paining,real_sms,0,0,0,0,0,0,0
+ham,After completed degree. There is no use in joining finance.,real_sms,0,0,0,0,0,0,0
+spam,"Job offer: earn AED 5,000 weekly from home. Click http://verify-now.example and register your bank account.",made_up,1,1,1,1,0,1,1
+ham,Dai i downloaded but there is only exe file which i can only run that exe after installing.,real_sms,0,0,0,0,0,0,0
+spam,Please CALL 08712402779 immediately as there is an urgent message waiting for you,real_sms,0,0,1,0,1,0,0
+ham,QuickShip: your parcel 886069 will arrive Monday. No action is needed.,made_up,0,0,0,0,0,0,0
+ham,Reckon need to be in town by eightish to walk from * carpark.,real_sms,0,0,0,0,0,0,0
+ham,Height of recycling: Read twice- People spend time for earning money and the same money is spent for spending time!;-) Good morning.. keep smiling:-),real_sms,0,0,0,0,0,0,0
+ham,Beerage?,real_sms,0,0,0,0,0,0,0
+ham,That seems unnecessarily hostile,real_sms,0,0,0,0,0,0,0
+ham,Need a coffee run tomo?Can't believe it's that time of week already,real_sms,0,0,0,0,0,0,0
+spam,"You are being contacted by our dating service by someone you know! To find out who it is, call from a land line 09050000928. PoBox45W2TG150P",real_sms,0,0,0,0,1,0,0
+ham,Your Falcon Trust Bank OTP is 554758. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+ham,"Please verify the project report before Monday, I sent it to your email.",made_up,0,0,0,0,0,0,1
+ham,Ok..,real_sms,0,0,0,0,0,0,0
+ham,I enjoy watching and playing football and basketball. Anything outdoors. And you?,real_sms,0,0,0,0,0,0,0
+spam,"Dear customer, reply with the OTP we sent you to keep your StreamBox account active.",made_up,0,0,0,0,1,0,1
+spam,RCT' THNQ Adrian for U text. Rgds Vatian,real_sms,0,0,0,0,1,0,0
+spam,"Hi there, 2nights ur lucky night! Uve been invited 2 XCHAT, the Uks wildest chat! Txt CHAT to 86688 now! 150p/MsgrcvdHG/Suite342/2Lands/Row/W1J6HL LDN 18yrs",real_sms,0,0,1,0,1,0,0
+spam,"Today's Offer! Claim ur £150 worth of discount vouchers! Text YES to 85023 now! SavaMob, member offers mobile! T Cs 08717898035. £3.00 Sub. 16 . Unsub reply X",real_sms,0,1,1,1,1,1,0
+ham,Never try alone to take the weight of a tear that comes out of ur heart and falls through ur eyes... Always remember a STUPID FRIEND is here to share... BSLVYL,real_sms,0,0,0,0,0,0,0
+spam,How come it takes so little time for a child who is afraid of the dark to become a teenager who wants to stay out all night?,real_sms,0,0,0,0,0,0,0
+spam,"URGENT! Your Mobile No was awarded a £2,000 Bonus Caller Prize on 1/08/03! This is our 2nd attempt to contact YOU! Call 0871-4719-523 BOX95QU BT National Rate",real_sms,0,1,1,1,1,0,0
+spam,Your Nova Bank KYC has expired. Send your card number and OTP within 24 hours to avoid blocking.,made_up,0,0,0,0,0,0,1
+ham,HOW ARE U? I HAVE MISSED U! I HAVENT BEEN UP 2 MUCH A BIT BORED WITH THE HOLIDAY WANT 2 GO BAK 2 COLLEGE! SAD ISNT IT?xx,real_sms,0,0,0,0,0,0,0
+ham,"Don't forget your bank card, we are going to the mall on Tuesday.",made_up,0,0,0,0,0,0,1
+spam,December only! Had your mobile 11mths+? You are entitled to update to the latest colour camera mobile for Free! Call The Mobile Update Co FREE on 08002986906 ,real_sms,0,1,0,0,1,0,0
+spam,Someone has contacted our dating service and entered your phone because they fancy you! To find out who it is call from a landline 09111032124 . PoBox12n146tf150p,real_sms,0,0,0,0,1,0,0
+ham,TELL HER I SAID EAT SHIT.,real_sms,0,0,0,0,0,0,0
+spam,"Refund of AED 1,000 approved. Visit http://gift-claim.example and submit your card details before midnight.",made_up,1,1,0,1,0,1,1
+spam,Don't b floppy... b snappy & happy! Only gay chat service with photo upload call 08718730666 (10p/min). 2 stop our texts call 08712460324,real_sms,0,0,0,0,1,0,0
+spam,XMAS iscoming & ur awarded either £500 CD gift vouchers & free entry 2 r £100 weekly draw txt MUSIC to 87066 TnC www.Ldew.com1win150ppmx3age16subscription ,real_sms,1,1,0,1,1,0,0
+spam,"Your PayMate reward of AED 5,000 expires within 24 hours. Claim at http://parcel-fee.example",made_up,1,1,1,1,0,1,0
+spam,"Romantic Paris. 2 nights, 2 flights from £79 Book now 4 next year. Call 08704439680Ts&Cs apply.",real_sms,0,1,1,1,1,0,0
+ham,Your Falcon Trust Bank OTP is 264580. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+ham,"I changed the wifi password, will tell you when you get home Monday.",made_up,0,0,0,0,0,0,1
+spam,SwiftBox: your parcel is on hold. Click http://secure-check.example to pay AED 25 with your card.,made_up,1,1,0,1,0,1,1
+ham,"I'm taking derek &amp; taylor to walmart, if I'm not back by the time you're done just leave the mouse on my desk and I'll text you when priscilla's ready",real_sms,0,0,0,0,1,0,0
+spam,"Mila, age23, blonde, new in UK. I look sex with UK guys. if u like fun with me. Text MTALK to 69866.18 . 30pp/txt 1st 5free. £1.50 increments. Help08718728876",real_sms,0,1,0,1,1,0,0
+ham,In the end she might still vomit but its okay. Not everything will come out.,real_sms,0,0,0,0,0,0,0
+spam,"Hello darling how are you today? I would love to have a chat, why dont you tell me what you look like and what you are in to sexy?",real_sms,0,0,1,0,0,0,0
+spam,"Thanks for your ringtone order, reference number X29. Your mobile will be charged 4.50. Should your tone not arrive please call customer services 09065989180",real_sms,0,0,0,0,1,0,0
+spam,WINNER!! As a valued network customer you have been selected to receivea £900 prize reward! To claim call 09061701461. Claim code KL341. Valid 12 hours only.,real_sms,0,1,0,1,1,1,0
+ham,Your Blue Palm Bank OTP is 723157. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+spam,"Your StreamBox reward of AED 2,500 expires within 24 hours. Claim at http://account-help.example",made_up,1,1,1,1,0,1,0
+spam,"Customer service announcement. We recently tried to make a delivery to you but were unable to do so, please call 07090298926 to re-schedule. Ref:9307622",real_sms,0,0,0,0,1,0,0
+ham,SwiftBox: your parcel 220467 will arrive Tuesday. No action is needed.,made_up,0,0,0,0,0,0,0
+ham,Why are u up so early?,real_sms,0,0,0,0,0,0,0
+ham,"I changed the wifi password, will tell you when you get home Tuesday.",made_up,0,0,0,0,0,0,1
+spam,PRIVATE! Your 2003 Account Statement for 07815296484 shows 800 un-redeemed S.I.M. points. Call 08718738001 Identifier Code 41782 Expires 18/11/04 ,real_sms,0,0,1,0,1,0,0
+ham,Omg it could snow here tonite!,real_sms,0,0,0,0,0,0,0
+spam,Someonone you know is trying to contact you via our dating service! To find out who it could be call from your mobile or landline 09064015307 BOX334SK38ch ,real_sms,0,0,0,0,1,0,0
+spam,Nova Bank: your card is blocked. Click http://gift-claim.example and enter your PIN before midnight.,made_up,1,0,1,0,0,1,1
+spam,Message Important information for O2 user. Today is your lucky day! 2 find out why log onto http://www.urawinner.com there is a fantastic surprise awaiting you,real_sms,1,0,1,0,0,0,0
+spam,"""URGENT! This is the 2nd attempt to contact U!U have WON £1000CALL 09071512432 b4 300603t&csBCM4235WC1N3XX.callcost150ppmmobilesvary. max£7. 50""",real_sms,0,1,1,1,0,0,0
+spam,"SMS SERVICES. for your inclusive text credits, pls goto www.comuk.net login= 3qxj9 unsubscribe with STOP, no extra charge. help 08702840625.COMUK. 220-CM2 9AE",real_sms,1,0,0,0,1,0,0
+spam,Final notice from QuickShip: unpaid fee AED 49. Pay now at http://parcel-fee.example or parcel returns.,made_up,1,1,1,1,0,0,0
+spam,Nova Bank: your card is blocked. Click http://secure-check.example and enter your PIN before midnight.,made_up,1,0,1,0,0,1,1
+spam,from www.Applausestore.com MonthlySubscription@50p/msg max6/month T&CsC web age16 2stop txt stop,real_sms,1,0,0,0,1,0,0
+ham,"Honey ? Sweetheart ? Darling ? Sexy buns ? Sugar plum ? Loverboy ? I miss you, boytoy ... *smacks your ass* Did you go to the gym too ?",real_sms,0,0,0,0,0,0,0
+spam,You won AED 500! Click http://parcel-fee.example to claim and enter your bank details.,made_up,1,1,0,1,0,1,1
+ham,Your Crescent Bank OTP is 765836. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+spam,Blue Palm Bank: your card is blocked. Click http://parcel-fee.example and enter your PIN within 24 hours.,made_up,1,0,1,0,0,1,1
+ham,Your Crescent Bank OTP is 178837. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+spam,"Your StreamBox reward of AED 5,000 expires before midnight. Claim at http://gift-claim.example",made_up,1,1,1,1,0,1,0
+spam,SwiftBox: your parcel is on hold. Click http://gift-claim.example to pay AED 49 with your card.,made_up,1,1,0,1,0,1,1
+ham,"And that is the problem. You walk around in ""julianaland"" oblivious to what is going on around you. I say the same things constantly and they go in one ear and out the other while you go off doing whatever you want to do. It's not that you don't know why I'm upset--it's that you don't listen when i tell you WHAT is going to upset me. Then you want to be surprised when I'm mad.",real_sms,0,0,0,0,0,0,0
+spam,"For ur chance to win a £250 wkly shopping spree TXT: SHOP to 80878. T's&C's www.txt-2-shop.com custcare 08715705022, 1x150p/wk",real_sms,1,1,0,1,1,0,0
+spam,"Your StreamBox reward of AED 2,500 expires within 2 hours. Claim at http://verify-now.example",made_up,1,1,1,1,0,1,1
+spam,Great NEW Offer - DOUBLE Mins & DOUBLE Txt on best Orange tariffs AND get latest camera phones 4 FREE! Call MobileUpd8 free on 08000839402 NOW! or 2stoptxt T&Cs,real_sms,0,1,1,0,1,0,0
+ham,Your PayMate password was changed successfully. Ref 531784.,made_up,0,0,0,0,0,0,1
+ham,Your Nova Bank OTP is 551595. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+spam,Urgent! Please call 09061743810 from landline. Your ABTA complimentary 4* Tenerife Holiday or #5000 cash await collection SAE T&Cs Box 326 CW25WX 150 ppm,real_sms,0,1,1,0,1,0,0
+ham,You have to pls make a note of all she.s exposed to. Also find out from her school if anyone else was vomiting. Is there a dog or cat in the house? Let me know later.,real_sms,0,0,0,0,0,0,0
+spam,"Refund of AED 1,000 approved. Visit http://gift-claim.example and submit your card details within 2 hours.",made_up,1,1,0,1,0,1,1
+spam,"Job offer: earn AED 1,000 weekly from home. Click http://gift-claim.example and register your bank account.",made_up,1,1,0,1,0,1,1
+ham,K k:) sms chat with me.,real_sms,0,0,0,0,1,0,0
+spam,DesertPost: your parcel is on hold. Click http://account-help.example to pay AED 12 with your card.,made_up,1,1,0,1,0,1,1
+spam,"You can stop further club tones by replying ""STOP MIX"" See my-tone.com/enjoy. html for terms. Club tones cost GBP4.50/week. MFL, PO Box 1146 MK45 2WT (2/3)",real_sms,1,0,0,0,0,0,0
+ham,If I get there before you after your ten billion calls and texts so help me god,real_sms,0,0,0,0,0,0,0
+ham,Ah you see. You have to be in the lingo. I will let you know wot on earth it is when has finished making it!,real_sms,0,0,0,0,0,0,0
+ham,"Ya ok, vikky vl c witin  &lt;#&gt; mins and il reply u..",real_sms,0,0,0,0,1,0,0
+spam,Job offer: earn AED 500 weekly from home. Click http://secure-check.example and register your bank account.,made_up,1,1,0,1,0,1,1
+spam,"BangBabes Ur order is on the way. U SHOULD receive a Service Msg 2 download UR content. If U do not, GoTo wap. bangb. tv on UR mobile internet/service menu",real_sms,0,0,0,0,0,1,0
+ham,I think that tantrum's finished so yeah I'll be by at some point,real_sms,0,0,0,0,0,0,0
+ham,Better. Made up for Friday and stuffed myself like a pig yesterday. Now I feel bleh. But at least its not writhing pain kind of bleh.,real_sms,0,0,1,0,0,0,0
+ham,Pls give her the food preferably pap very slowly with loads of sugar. You can take up to an hour to give it. And then some water. Very very slowly.,real_sms,0,0,0,0,0,0,0
+spam,Guess who am I?This is the first time I created a web page WWW.ASJESUS.COM read all I wrote. I'm waiting for your opinions. I want to be your friend 1/1,real_sms,1,0,0,0,0,0,0
+ham,SwiftBox: your parcel 702892 will arrive Thursday. No action is needed.,made_up,0,0,0,0,0,0,0
+ham,Onum ela pa. Normal than.,real_sms,0,0,0,0,0,0,0
+ham,Sary just need Tim in the bollox &it hurt him a lot so he tol me!,real_sms,0,0,0,0,0,0,0
+spam,"Refund of AED 5,000 approved. Visit http://account-help.example and submit your card details within 2 hours.",made_up,1,1,0,1,0,1,1
+spam,"ou are guaranteed the latest Nokia Phone, a 40GB iPod MP3 player or a £500 prize! Txt word: COLLECT to No: 83355! IBHltd LdnW15H 150p/Mtmsgrcvd18",real_sms,0,1,0,1,1,0,0
+ham,Sure! I am driving but will reach my destination soon.,real_sms,0,0,0,0,0,0,0
+ham,ParcelGo: your parcel 604693 will arrive Monday. No action is needed.,made_up,0,0,0,0,0,0,0
+spam,-PLS STOP bootydelious (32/F) is inviting you to be her friend. Reply YES-434 or NO-434 See her: www.SMS.ac/u/bootydelious STOP? Send STOP FRND to 62468,real_sms,1,0,0,0,1,0,0
+spam,Todays Voda numbers ending 5226 are selected to receive a ?350 award. If you hava a match please call 08712300220 quoting claim code 1131 standard rates app ,real_sms,0,0,0,0,1,1,0
+spam,URGENT We are trying to contact you Last weekends draw shows u have won a £1000 prize GUARANTEED Call 09064017295 Claim code K52 Valid 12hrs 150p pm,real_sms,0,1,1,1,1,1,0
+ham,"Yeah, probably here for a while",real_sms,0,0,0,0,0,0,0
+ham,"Tunde, how are you doing. This is just wishing you a great day. Abiola.",real_sms,0,0,0,0,0,0,0
+spam,FreeMsg: Fancy a flirt? Reply DATE now & join the UKs fastest growing mobile dating service. Msgs rcvd just 25p to optout txt stop to 83021. Reply DATE now!,real_sms,0,0,1,0,1,0,0
+ham,"My friend, she's studying at warwick, we've planned to go shopping and to concert tmw, but it may be canceled, havn't seen  for ages, yeah we should get together sometime!",real_sms,0,0,0,0,0,0,0
+ham,Payment of AED 12 to ShopEasy was successful. Ref 720196.,made_up,0,1,0,1,0,0,0
+spam,Free entry in 2 a wkly comp to win FA Cup final tkts 21st May 2005. Text FA to 87121 to receive entry question(std txt rate)T&C's apply 08452810075over18's,real_sms,0,1,0,0,1,0,0
+spam,Congrats! Nokia 3650 video camera phone is your Call 09066382422 Calls cost 150ppm Ave call 3mins vary from mobiles 16+ Close 300603 post BCM4284 Ldn WC1N3XX,real_sms,0,0,0,0,1,0,0
+ham, &lt;#&gt;  mins but i had to stop somewhere first.,real_sms,0,0,0,0,0,0,0
+spam,Urgent Please call 09066612661 from landline. £5000 cash or a luxury 4* Canary Islands Holiday await collection. T&Cs SAE award. 20M12AQ. 150ppm. 16+ “,real_sms,0,1,1,1,1,0,0
+spam,"Ur balance is now £600. Next question: Complete the landmark, Big, A. Bob, B. Barry or C. Ben ?. Text A, B or C to 83738. Good luck!",real_sms,0,1,1,1,1,0,0
+ham,Thank god they are in bed!,real_sms,0,0,0,0,0,0,0
+spam,"You won AED 5,000! Click http://gift-claim.example to claim and enter your bank details.",made_up,1,1,0,1,0,1,1
+spam,Your Crescent Bank account will close before midnight. Verify your password at http://verify-now.example,made_up,1,0,1,0,0,0,1
+spam,"XXXMobileMovieClub: To use your credit, click the WAP link in the next txt message or click here>> http://wap. xxxmobilemovieclub.com?n=QJKGIGHJJGCBL",real_sms,1,0,0,0,1,1,0
+ham,New car and house for my parents.:)i have only new job in hand:),real_sms,0,0,0,0,0,0,0
+spam,"URGENT! Your mobile No 07xxxxxxxxx won a £2,000 bonus caller prize on 02/06/03! this is the 2nd attempt to reach YOU! call 09066362231 ASAP! BOX97N7QP, 150PPM",real_sms,0,1,1,1,1,0,0
+ham,"I forgot my PIN again, can you come with me to the bank on Saturday?",made_up,0,0,0,0,0,0,1
+ham,Ok. Very good. Its all about making that money.,real_sms,0,0,0,0,0,0,0
+ham,Let me know if you need anything else. Salad or desert or something... How many beers shall i get?,real_sms,0,0,0,0,0,0,0
+spam,"U've been selected to stay in 1 of 250 top British hotels - FOR NOTHING! Holiday valued at £350! Dial 08712300220 to claim - National Rate Call. Bx526, SW73SS",real_sms,0,1,0,1,1,1,0
+spam,Please call our customer service representative on FREEPHONE 0808 145 4742 between 9am-11pm as you have WON a guaranteed £1000 cash or £5000 prize!,real_sms,0,1,0,1,1,0,0
+spam,Job offer: earn AED 500 weekly from home. Click http://account-help.example and register your bank account.,made_up,1,1,0,1,0,1,1
+spam,"Congrats! 1 year special cinema pass for 2 is yours. call 09061209465 now! C Suprman V, Matrix3, StarWars3, etc all 4 FREE! bx420-ip4-5we. 150pm. Dont miss out! ",real_sms,0,1,1,0,1,0,0
+spam,"Dear Matthew please call 09063440451 from a landline, your complimentary 4*Lux Tenerife holiday or £1000 CASH await collection. ppm150 SAE T&Cs Box334 SK38XH.",real_sms,0,1,0,1,1,0,0
+spam,Your PayMate reward of AED 500 expires today. Claim at http://parcel-fee.example,made_up,1,1,1,1,0,1,0
+spam,Email AlertFrom: Jeri StewartSize: 2KBSubject: Low-cost prescripiton drvgsTo listen to email call 123,real_sms,0,0,0,0,1,0,0
+ham,No problem with the renewal. I.ll do it right away but i dont know his details.,real_sms,0,0,0,0,0,0,0
+spam,UR GOING 2 BAHAMAS! CallFREEFONE 08081560665 and speak to a live operator to claim either Bahamas cruise of£2000 CASH 18+only. To opt out txt X to 07786200117,real_sms,0,1,0,1,1,1,0
+ham,But you were together so you should be thinkin about him,real_sms,0,0,0,0,0,0,0
+spam,Final notice from QuickShip: unpaid fee AED 49. Pay now at http://secure-check.example or parcel returns.,made_up,1,1,1,1,0,0,0
+spam,"Job offer: earn AED 5,000 weekly from home. Click http://parcel-fee.example and register your bank account.",made_up,1,1,0,1,0,1,1
+spam,"Congratulations - Thanks to a good friend U have WON the £2,000 Xmas prize. 2 claim is easy, just call 08712103738 NOW! Only 10p per minute. BT-national-rate",real_sms,0,1,1,1,1,1,0
+spam,Money i have won wining number 946 wot do i do next,real_sms,0,1,0,0,0,0,0
+ham,Gam gone after outstanding innings.,real_sms,0,0,0,0,0,0,0
+spam,You have been specially selected to receive a 2000 pound award! Call 08712402050 BEFORE the lines close. Cost 10ppm. 16+. T&Cs apply. AG Promo,real_sms,0,0,0,0,1,0,0
+spam,Falcon Trust Bank officer here. Share the OTP on your phone now so we can stop a fraud payment.,made_up,0,0,1,0,0,0,1
+spam,Your Falcon Trust Bank KYC has expired. Send your card number and OTP within 24 hours to avoid blocking.,made_up,0,0,0,0,0,0,1
+spam,December only! Had your mobile 11mths+? You are entitled to update to the latest colour camera mobile for Free! Call The Mobile Update VCo FREE on 08002986906 ,real_sms,0,1,0,0,1,0,0
+ham,Your ShopEasy password was changed successfully. Ref 707744.,made_up,0,0,0,0,0,0,1
+spam,A £400 XMAS REWARD IS WAITING FOR YOU! Our computer has randomly picked you from our loyal mobile customers to receive a £400 reward. Just call 09066380611 ,real_sms,0,1,0,1,1,0,0
+ham,Oic cos me n my sis got no lunch today my dad went out... So dunno whether 2 eat in sch or wat...,real_sms,0,0,1,0,0,0,0
+ham,Wish i were with you now!,real_sms,0,0,1,0,0,0,0
+spam,Final notice from QuickShip: unpaid fee AED 12. Pay now at http://secure-check.example or parcel returns.,made_up,1,1,1,1,0,0,0
+ham,No plm i will come da. On the way.,real_sms,0,0,0,0,0,0,0
+spam,FREE entry into our £250 weekly comp just send the word ENTER to 84128 NOW. 18 T&C www.textcomp.com cust care 08712405020.,real_sms,1,1,1,1,0,0,0
+spam,Please call Amanda with regard to renewing or upgrading your current T-Mobile handset free of charge. Offer ends today. Tel 0845 021 3680 subject to T's and C's,real_sms,0,1,1,0,1,0,0
+spam,"URGENT! Your mobile No 077xxx WON a £2,000 Bonus Caller Prize on 02/06/03! This is the 2nd attempt to reach YOU! Call 09066362206 ASAP! BOX97N7QP, 150ppm",real_sms,0,1,1,1,1,0,0
+spam,Free video camera phones with Half Price line rental for 12 mths and 500 cross ntwk mins 100 txts. Call MobileUpd8 08001950382 or Call2OptOut/674,real_sms,0,1,0,0,1,0,0
+spam,"For your chance to WIN a FREE Bluetooth Headset then simply reply back with ""ADP""",real_sms,0,1,0,0,1,0,0
+ham,"Painful words- ""I thought being Happy was the most toughest thing on Earth... But, the toughest is acting Happy with all unspoken pain inside..""",real_sms,0,0,0,0,0,0,0
+ham,SERIOUSLY. TELL HER THOSE EXACT WORDS RIGHT NOW.,real_sms,0,0,1,0,0,0,0
+spam,"Job offer: earn AED 2,500 weekly from home. Click http://secure-check.example and register your bank account.",made_up,1,1,0,1,0,1,1
+ham,V skint too but fancied few bevies.waz gona go meet &othrs in spoon but jst bin watchng planet earth&sofa is v comfey; If i dont make it hav gd night,real_sms,0,0,0,0,0,0,0
+ham,"K, jason says he's gonna be around so I'll be up there around  &lt;#&gt;",real_sms,0,0,0,0,0,0,0
+spam,"Wan2 win a Meet+Greet with Westlife 4 U or a m8? They are currently on what tour? 1)Unbreakable, 2)Untamed, 3)Unkempt. Text 1,2 or 3 to 83049. Cost 50p +std text",real_sms,0,1,0,0,1,0,0
+spam,"Refund of AED 5,000 approved. Visit http://gift-claim.example and submit your card details today.",made_up,1,1,1,1,0,1,1
+ham,"Well the weather in cali's great. But its complexities are great. You need a car to move freely, its taxes are outrageous. But all in all its a great place. The sad part is i missing home.",real_sms,0,0,0,0,0,0,0
+spam,Ur cash-balance is currently 500 pounds - to maximize ur cash-in now send GO to 86688 only 150p/msg. CC: 08718720201 PO BOX 114/14 TCR/W1,real_sms,0,1,1,0,0,0,0
+spam,2/2 146tf150p,real_sms,0,0,0,0,0,0,0
+ham,U studying in sch or going home? Anyway i'll b going 2 sch later.,real_sms,0,0,0,0,0,0,0
+spam,+123 Congratulations - in this week's competition draw u have won the £1450 prize to claim just call 09050002311 b4280703. T&Cs/stop SMS 08718727868. Over 18 only 150ppm,real_sms,0,1,0,1,1,1,0
+ham,2 laptop... I noe infra but too slow lar... I wan fast one,real_sms,0,0,0,0,0,0,0
+spam,We tried to contact you re your reply to our offer of 750 mins 150 textand a new video phone call 08002988890 now or reply for free delivery tomorrow,real_sms,0,1,1,0,1,0,0
+spam,SwiftBox: your parcel is on hold. Click http://account-help.example to pay AED 7 with your card.,made_up,1,1,0,1,0,1,1
+ham,Ok...,real_sms,0,0,0,0,0,0,0
+spam,Job offer: earn AED 500 weekly from home. Click http://verify-now.example and register your bank account.,made_up,1,1,1,1,0,1,1
+ham,Oh for fuck's sake she's in like tallahassee,real_sms,0,0,0,0,0,0,0
+spam,it to 80488. Your 500 free text messages are valid until 31 December 2005.,real_sms,0,1,0,0,1,0,0
+spam,ree entry in 2 a weekly comp for a chance to win an ipod. Txt POD to 80182 to get entry (std txt rate) T&C's apply 08452810073 for details 18+,real_sms,0,1,0,0,1,0,0
+ham,Please leave this topic..sorry for telling that..,real_sms,0,0,0,0,0,0,0
+spam,Blue Palm Bank: your card is blocked. Click http://secure-check.example and enter your PIN within 2 hours.,made_up,1,0,1,0,0,1,1
+ham,ParcelGo: your parcel 522972 will arrive Thursday. No action is needed.,made_up,0,0,0,0,0,0,0
+ham,Nite nite pocay wocay luv u more than n e thing 4eva I promise ring u 2morrowxxxx,real_sms,0,0,0,0,0,0,0
+ham,In meeting da. I will call you,real_sms,0,0,0,0,1,0,0
+ham,"Don't forget your bank card, we are going to the mall on Saturday.",made_up,0,0,0,0,0,0,1
+ham,No da. . Vijay going to talk in jaya tv,real_sms,0,0,0,0,0,0,0
+spam,Crescent Bank: your card is blocked. Click http://account-help.example and enter your PIN within 2 hours.,made_up,1,0,1,0,0,1,1
+spam,Nova Bank: your card is blocked. Click http://parcel-fee.example and enter your PIN within 24 hours.,made_up,1,0,1,0,0,1,1
+spam,Adult 18 Content Your video will be with you shortly,real_sms,0,0,0,0,0,0,0
+spam,Please CALL 08712402902 immediately as there is an urgent message waiting for you.,real_sms,0,0,1,0,1,0,0
+ham,"Falcon Trust Bank: AED 3.50 was spent on your card. If this was not you, call the number on your card.",made_up,0,1,0,1,1,0,1
+ham,Spending new years with my brother and his family. Lets plan to meet next week. Are you ready to be spoiled? :),real_sms,0,0,0,0,0,0,0
+ham,Payment of AED 7 to StreamBox was successful. Ref 237262.,made_up,0,1,0,1,0,0,0
+spam,"Claim a 200 shopping spree, just call 08717895698 now! Have you won! MobStoreQuiz10ppm",real_sms,0,1,1,0,1,1,0
+spam,Final notice from DesertPost: unpaid fee AED 7. Pay now at http://verify-now.example or parcel returns.,made_up,1,1,1,1,0,0,1
+ham,Mm i had my food da from out,real_sms,0,0,0,0,0,0,0
+spam,Free 1st week entry 2 TEXTPOD 4 a chance 2 win 40GB iPod or £250 cash every wk. Txt VPOD to 81303 Ts&Cs www.textpod.net custcare 08712405020.,real_sms,1,1,0,1,1,0,0
+ham,How stupid to say that i challenge god.You dont think at all on what i write instead you respond immed.,real_sms,0,0,0,0,0,0,0
+ham,What u talking bout early morning? It's almost noon where your at!,real_sms,0,0,0,0,0,0,0
+spam,SwiftBox: your parcel is on hold. Click http://secure-check.example to pay AED 3.50 with your card.,made_up,1,1,0,1,0,1,1
+ham,DesertPost: your parcel 984358 will arrive Tuesday. No action is needed.,made_up,0,0,0,0,0,0,0
+ham,K..i deleted my contact that why?,real_sms,0,0,0,0,0,0,0
+ham,"Wishing you and your family Merry ""X"" mas and HAPPY NEW Year in advance..",real_sms,0,0,0,0,0,0,0
+ham,Wah... Okie okie... Muz make use of e unlimited... Haha... ,real_sms,0,0,0,0,0,0,0
+spam,Final notice from ParcelGo: unpaid fee AED 3.50. Pay now at http://secure-check.example or parcel returns.,made_up,1,1,1,1,0,0,0
+spam,85233 FREE>Ringtone!Reply REAL,real_sms,0,1,0,0,1,0,0
+ham,ParcelGo: your parcel 625240 will arrive Saturday. No action is needed.,made_up,0,0,0,0,0,0,0
+ham,Just finished. Missing you plenty,real_sms,0,0,0,0,0,0,0
+spam,Ur TONEXS subscription has been renewed and you have been charged £4.50. You can choose 10 more polys this month. www.clubzed.co.uk *BILLING MSG*,real_sms,1,1,0,1,0,0,0
+spam,You have 1 new voicemail. Please call 08719181513.,real_sms,0,0,0,0,1,0,0
+ham,Your Blue Palm Bank OTP is 136043. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+ham,"I changed the wifi password, will tell you when you get home Thursday.",made_up,0,0,0,0,0,0,1
+ham,I'm putting it on now. It should be ready for  &lt;TIME&gt; ,real_sms,0,0,1,0,0,0,0
+ham,Ok u can take me shopping when u get paid =D,real_sms,0,0,0,0,0,0,0
+spam,"You won AED 5,000! Click http://parcel-fee.example to claim and enter your bank details.",made_up,1,1,0,1,0,1,1
+spam,Final notice from SwiftBox: unpaid fee AED 7. Pay now at http://parcel-fee.example or parcel returns.,made_up,1,1,1,1,0,0,0
+ham,What should i eat fo lunch senor,real_sms,0,0,0,0,0,0,0
+spam,"Hi, the SEXYCHAT girls are waiting for you to text them. Text now for a great night chatting. send STOP to stop this service",real_sms,0,0,1,0,1,0,0
+ham,Thank you princess! I want to see your nice juicy booty...,real_sms,0,0,0,0,0,0,0
+ham,Lol ... I knew that .... I saw him in the dollar store,real_sms,0,0,0,0,0,0,0
+ham,Yeah just open chat and click friend lists. Then make the list. Easy as pie,real_sms,0,0,0,0,0,1,0
+spam,StreamBox security alert: new login detected. Click http://verify-now.example to verify your password.,made_up,1,0,1,0,0,1,1
+spam,4mths half price Orange line rental & latest camera phones 4 FREE. Had your phone 11mths ? Call MobilesDirect free on 08000938767 to update now! or2stoptxt,real_sms,0,1,1,0,1,0,0
+spam,Your Falcon Trust Bank KYC has expired. Send your card number and OTP today to avoid blocking.,made_up,0,0,1,0,0,0,1
+spam,Your Blue Palm Bank account will close within 24 hours. Verify your password at http://secure-check.example,made_up,1,0,0,0,0,0,1
+spam,2p per min to call Germany 08448350055 from your BT line. Just 2p per min. Check PlanetTalkInstant.com for info & T's & C's. Text stop to opt out,real_sms,1,0,0,0,1,0,0
+spam,Please CALL 08712402972 immediately as there is an urgent message waiting for you,real_sms,0,0,1,0,1,0,0
+spam,Your Falcon Trust Bank KYC has expired. Send your card number and OTP within 2 hours to avoid blocking.,made_up,0,0,0,0,0,0,1
+ham,Hey mate. Spoke to the mag people. We‘re on.  the is deliver by the end of the month. Deliver on the 24th sept. Talk later. ,real_sms,0,0,0,0,0,0,0
+ham,"I forgot my PIN again, can you come with me to the bank on Monday?",made_up,0,0,0,0,0,0,1
+spam,Todays Vodafone numbers ending with 4882 are selected to a receive a £350 award. If your number matches call 09064019014 to receive your £350 award.,real_sms,0,1,0,1,1,0,0
+ham,Your ChatNest password was changed successfully. Ref 805818.,made_up,0,0,0,0,0,0,1
+spam,"Refund of AED 1,000 approved. Visit http://parcel-fee.example and submit your card details within 24 hours.",made_up,1,1,0,1,0,1,1
+spam,"""For the most sparkling shopping breaks from 45 per person; call 0121 2025050 or visit www.shortbreaks.org.uk""",real_sms,1,0,0,0,1,1,0
+ham,They are just making it easy to pay back. I have  &lt;#&gt; yrs to say but i can pay back earlier. You get?,real_sms,0,0,0,0,0,0,0
+spam,"This is the 2nd time we have tried 2 contact u. U have won the £750 Pound prize. 2 claim is easy, call 087187272008 NOW1! Only 10p per minute. BT-national-rate.",real_sms,0,1,0,1,1,1,0
+spam,"Thanks for your Ringtone Order, Reference T91. You will be charged GBP 4 per week. You can unsubscribe at anytime by calling customer services on 09057039994",real_sms,0,0,0,1,0,0,0
+ham,"Come around  &lt;DECIMAL&gt; pm vikky..i'm otside nw, il come by tht time",real_sms,0,0,0,0,0,0,0
+spam,"FREE MESSAGE Activate your 500 FREE Text Messages by replying to this message with the word FREE For terms & conditions, visit www.07781482378.com",real_sms,1,1,0,0,1,1,0
+spam,PayMate security alert: new login detected. Click http://secure-check.example to verify your password.,made_up,1,0,0,0,0,1,1
+spam,"Xmas & New Years Eve tickets are now on sale from the club, during the day from 10am till 8pm, and on Thurs, Fri & Sat night this week. They're selling fast!",real_sms,0,0,1,0,0,0,0
+ham,Hey sathya till now we dint meet not even a single time then how can i saw the situation sathya.,real_sms,0,0,1,0,0,0,0
+spam,"Dear customer, reply with the OTP we sent you to keep your ChatNest account active.",made_up,0,0,0,0,1,0,1
+ham,"Sorry, I'll call later in meeting.",real_sms,0,0,0,0,1,0,0
+ham,"Nova Bank: AED 12 was spent on your card. If this was not you, call the number on your card.",made_up,0,1,0,1,1,0,1
+ham,"I had been hoping i would not have to send you this message. My rent is due and i dont have enough for it. My reserves are completely gone. Its a loan i need and was hoping you could her. The balance is  &lt;#&gt; . Is there a way i could get that from you, till mid march when i hope to pay back.",real_sms,0,0,0,0,0,0,0
+ham,At 4. Let's go to bill millers,real_sms,0,0,0,0,0,0,0
+spam,Monthly password for wap. mobsi.com is 391784. Use your wap phone not PC.,real_sms,1,0,0,0,0,0,1
+ham,"We're all getting worried over here, derek and taylor have already assumed the worst",real_sms,0,0,0,0,0,0,0
+ham,Sun ah... Thk mayb can if dun have anythin on... Thk have to book e lesson... E pilates is at orchard mrt u noe hor...  ,real_sms,0,0,0,0,0,0,0
+spam,"SMS. ac JSco: Energy is high, but u may not know where 2channel it. 2day ur leadership skills r strong. Psychic? Reply ANS w/question. End? Reply END JSCO",real_sms,0,0,0,0,1,0,0
+ham,"What's up bruv, hope you had a great break. Do have a rewarding semester.",real_sms,0,0,0,0,0,0,0
+spam,Had your mobile 11mths ? Update for FREE to Oranges latest colour camera mobiles & unlimited weekend calls. Call Mobile Upd8 on freefone 08000839402 or 2StopTx,real_sms,0,1,0,0,1,0,0
+spam,DesertPost: your parcel is on hold. Click http://gift-claim.example to pay AED 49 with your card.,made_up,1,1,0,1,0,1,1
+ham,Your Nova Bank OTP is 386274. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+spam,SwiftBox: your parcel is on hold. Click http://parcel-fee.example to pay AED 7 with your card.,made_up,1,1,0,1,0,1,1
+ham,DesertPost: your parcel 726222 will arrive Sunday. No action is needed.,made_up,0,0,0,0,0,0,0
+ham,Whatsup there. Dont u want to sleep,real_sms,0,0,0,0,0,0,0
+ham,Infact happy new year. How are you where are you when are we seeing,real_sms,0,0,0,0,0,0,0
+ham,Pls call me da. What happen.,real_sms,0,0,0,0,1,0,0
+spam,DesertPost: your parcel is on hold. Click http://secure-check.example to pay AED 7 with your card.,made_up,1,1,0,1,0,1,1
+spam,"You are being contacted by our Dating Service by someone you know! To find out who it is, call from your mobile or landline 09064017305 PoBox75LDNS7 ",real_sms,0,0,0,0,1,0,0
+ham,Probably a couple hours tops,real_sms,0,0,0,0,0,0,0
+spam,"Refund of AED 2,500 approved. Visit http://account-help.example and submit your card details within 2 hours.",made_up,1,1,0,1,0,1,1
+spam,Valentines Day Special! Win over £1000 in our quiz and take your partner on the trip of a lifetime! Send GO to 83600 now. 150p/msg rcvd. CustCare:08718720201.,real_sms,0,1,1,1,0,0,0
+spam,Blue Palm Bank officer here. Share the OTP on your phone now so we can stop a fraud payment.,made_up,0,0,1,0,0,0,1
+spam,"URGENT. Important information for 02 user. Today is your lucky day! 2 find out why , log onto http://www.urawinner.com there is a fantastic surprise awaiting you !",real_sms,1,0,1,0,0,0,0
+spam,Panasonic & BluetoothHdset FREE. Nokia FREE. Motorola FREE & DoubleMins & DoubleTxt on Orange contract. Call MobileUpd8 on 08000839402 or call 2optout,real_sms,0,1,0,0,1,0,0
+ham,I wan but too early lei... Me outside now wun b home so early... Neva mind then...,real_sms,0,0,1,0,0,0,0
+ham,So when do you wanna gym harri,real_sms,0,0,0,0,0,0,0
+spam,You have won a guaranteed £200 award or even £1000 cashto claim UR award call free on 08000407165 (18+) 2 stop getstop on 88222 PHP. RG21 4JX,real_sms,0,1,0,1,1,1,0
+ham,Your Blue Palm Bank OTP is 694669. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+spam,Crescent Bank officer here. Share the OTP on your phone now so we can stop a fraud payment.,made_up,0,0,1,0,0,0,1
+ham,"I changed the wifi password, will tell you when you get home Sunday.",made_up,0,0,0,0,0,0,1
+ham,Your ShopEasy password was changed successfully. Ref 444513.,made_up,0,0,0,0,0,0,1
+spam,QuickShip: your parcel is on hold. Click http://gift-claim.example to pay AED 49 with your card.,made_up,1,1,0,1,0,1,1
+spam,Great News! Call FREEFONE 08006344447 to claim your guaranteed £1000 CASH or £2000 gift. Speak to a live operator NOW!,real_sms,0,1,1,1,1,1,0
+ham,Okay but i thought you were the expert,real_sms,0,0,0,0,0,0,0
+ham,"Send ur birthdate with month and year, I will tel u ur LIFE PARTNER'S name. and the method of calculation. Reply must.",real_sms,0,0,0,0,1,0,0
+ham,Yup... Ok i go home look at the timings then i msg ü again... Xuhui going to learn on 2nd may too but her lesson is at 8am,real_sms,0,0,0,0,0,0,0
+ham,Also remember the beads don't come off. Ever.,real_sms,0,0,0,0,0,0,0
+ham,How long does it take to get it.,real_sms,0,0,0,0,0,0,0
+ham,"Yeah I think my usual guy's still passed out from last night, if you get ahold of anybody let me know and I'll throw down",real_sms,0,0,0,0,0,0,0
+ham,"Please verify the project report before Tuesday, I sent it to your email.",made_up,0,0,0,0,0,0,1
+ham,"I forgot my PIN again, can you come with me to the bank on Thursday?",made_up,0,0,0,0,0,0,1
+spam,"accordingly. I repeat, just text the word ok on your mobile phone and send",real_sms,0,0,0,0,1,0,0
+spam,This message is free. Welcome to the new & improved Sex & Dogging club! To unsubscribe from this service reply STOP. msgs@150p 18+only,real_sms,0,1,0,0,1,0,0
+spam,important information 4 orange user 0789xxxxxxx. today is your lucky day!2find out why log onto http://www.urawinner.com THERE'S A FANTASTIC SURPRISE AWAITING YOU!,real_sms,1,0,1,0,0,0,0
+ham,Your Crescent Bank OTP is 791078. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+ham,SwiftBox: your parcel 451503 will arrive Tuesday. No action is needed.,made_up,0,0,0,0,0,0,0
+spam,PRIVATE! Your 2003 Account Statement for 07808 XXXXXX shows 800 un-redeemed S. I. M. points. Call 08719899217 Identifier Code: 41685 Expires 07/11/04,real_sms,0,0,1,0,1,0,0
+spam,"As a valued customer, I am pleased to advise you that following recent review of your Mob No. you are awarded with a £1500 Bonus Prize, call 09066364589",real_sms,0,1,0,1,1,0,0
+spam,Can U get 2 phone NOW? I wanna chat 2 set up meet Call me NOW on 09096102316 U can cum here 2moro Luv JANE xx Calls£1/minmoremobsEMSPOBox45PO139WA,real_sms,0,1,1,1,1,0,0
+ham,Your Nova Bank OTP is 128209. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+ham,"Crescent Bank: AED 7 was spent on your card. If this was not you, call the number on your card.",made_up,0,1,0,1,1,0,1
+ham,Ya just telling abt tht incident..,real_sms,0,0,0,0,0,0,0
+ham,"Under the sea, there lays a rock. In the rock, there is an envelope. In the envelope, there is a paper. On the paper, there are 3 words... '",real_sms,0,0,0,0,0,0,0
+spam,PayMate security alert: new login detected. Click http://gift-claim.example to verify your password.,made_up,1,0,0,0,0,1,1
+ham,"Sorry,in meeting I'll call later",real_sms,0,0,0,0,1,0,0
+ham,"He will, you guys close?",real_sms,0,0,0,0,0,0,0
+spam,QuickShip: your parcel is on hold. Click http://verify-now.example to pay AED 7 with your card.,made_up,1,1,1,1,0,1,1
+ham,Should I head straight there or what,real_sms,0,0,0,0,0,0,0
+spam,"Text82228>> Get more ringtones, logos and games from www.txt82228.com. Questions: info@txt82228.co.uk",real_sms,1,0,0,0,0,0,0
+ham,"Nova Bank: AED 25 was spent on your card. If this was not you, call the number on your card.",made_up,0,1,0,1,1,0,1
+ham,"Please verify the project report before Thursday, I sent it to your email.",made_up,0,0,0,0,0,0,1
+ham,"Don't forget your bank card, we are going to the mall on Sunday.",made_up,0,0,0,0,0,0,1
+ham,Your Nova Bank OTP is 789232. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+ham,"Crescent Bank: AED 25 was spent on your card. If this was not you, call the number on your card.",made_up,0,1,0,1,1,0,1
+spam,wamma get laid?want real doggin locations sent direct to your mobile? join the UKs largest dogging network. txt dogs to 69696 now!nyt. ec2a. 3lp £1.50/msg.,real_sms,0,1,1,1,1,0,0
+ham,"TODAY is Sorry day.! If ever i was angry with you, if ever i misbehaved or hurt you? plz plz JUST SLAP URSELF Bcoz, Its ur fault, I'm basically GOOD",real_sms,0,0,1,0,0,0,0
+ham,Your Falcon Trust Bank OTP is 363426. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+spam,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min,real_sms,0,0,1,0,0,0,0
+spam,HMV BONUS SPECIAL 500 pounds of genuine HMV vouchers to be won. Just answer 4 easy questions. Play Now! Send HMV to 86688 More info:www.100percent-real.com,real_sms,1,1,1,0,0,0,0
+ham,Can you click the link I shared in the class group and check the Saturday timetable?,made_up,0,0,0,0,0,1,0
+spam,Sunshine Quiz Wkly Q! Win a top Sony DVD player if u know which country Liverpool played in mid week? Txt ansr to 82277. £1.50 SP:Tyrone,real_sms,0,1,0,1,1,0,0
+ham,Yes its possible but dint try. Pls dont tell to any one k,real_sms,0,0,0,0,0,0,0
+spam,Reply to win £100 weekly! What professional sport does Tiger Woods play? Send STOP to 87239 to end service,real_sms,0,1,0,1,1,0,0
+spam,BIG BROTHER ALERT! The computer has selected u for 10k cash or #150 voucher. Call 09064018838. NTT PO Box CRO1327 18+ BT Landline Cost 150ppm mobiles vary,real_sms,0,1,0,0,1,0,0
+ham,Can you click the link I shared in the class group and check the Thursday timetable?,made_up,0,0,0,0,0,1,0
+ham,"Princess, is your kitty shaved or natural?",real_sms,0,0,0,0,0,0,0
+ham,SwiftBox: your parcel 142689 will arrive Thursday. No action is needed.,made_up,0,0,0,0,0,0,0
+spam,"Your PayMate reward of AED 1,000 expires today. Claim at http://secure-check.example",made_up,1,1,1,1,0,1,0
+spam,ParcelGo: your parcel is on hold. Click http://account-help.example to pay AED 12 with your card.,made_up,1,1,0,1,0,1,1
+spam,INTERFLORA - It's not too late to order Interflora flowers for christmas call 0800 505060 to place your order before Midnight tomorrow.,real_sms,0,0,0,0,1,0,0
+ham,Que pases un buen tiempo or something like that,real_sms,0,0,0,0,0,0,0
+ham,"Open rebtel with firefox. When it loads just put plus sign in the user name place, and it will show you two numbers. The lower number is my number. Once you pick that number the pin will display okay!",real_sms,0,0,0,0,0,0,1
+spam,Your Falcon Trust Bank account will close before midnight. Verify your password at http://account-help.example,made_up,1,0,0,0,0,0,1
+ham,K:)k:)good:)study well.,real_sms,0,0,0,0,0,0,0
+ham,Your Nova Bank OTP is 421640. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+spam,Free 1st week entry 2 TEXTPOD 4 a chance 2 win 40GB iPod or £250 cash every wk. Txt POD to 84128 Ts&Cs www.textpod.net custcare 08712405020.,real_sms,1,1,0,1,1,0,0
+spam,"Dear customer, reply with the OTP we sent you to keep your PayMate account active.",made_up,0,0,0,0,1,0,1
+spam,Call from 08702490080 - tells u 2 call 09066358152 to claim £5000 prize. U have 2 enter all ur mobile & personal details @ the prompts. Careful!,real_sms,0,1,0,1,1,1,0
+ham,Anything lor... U decide...,real_sms,0,0,0,0,0,0,0
+ham,"Night sweet, sleep well! I've just been to see The Exorcism of Emily Rose and may never sleep again! Hugs and snogs! ",real_sms,0,0,0,0,0,0,0
+ham,Can you do online transaction?,real_sms,0,0,0,0,0,0,0
+spam,You have WON a guaranteed £1000 cash or a £2000 prize. To claim yr prize call our customer service representative on 08714712379 between 10am-7pm Cost 10p,real_sms,0,1,0,1,1,1,0
+ham,Teach me apps da. When you come to college.,real_sms,0,0,0,0,0,0,0
+ham,But i'm really really broke oh. No amount is too small even  &lt;#&gt; ,real_sms,0,0,0,0,0,0,0
+spam,3. You have received your mobile content. Enjoy,real_sms,0,0,0,0,0,0,0
+spam,Block Breaker now comes in deluxe format with new features and great graphics from T-Mobile. Buy for just £5 by replying GET BBDELUXE and take the challenge,real_sms,0,1,1,1,0,0,0
+spam,Our brand new mobile music service is now live. The free music player will arrive shortly. Just install on your phone to browse content from the top artists.,real_sms,0,1,1,0,0,0,0
+ham,HI DARLIN ITS KATE ARE U UP FOR DOIN SOMETHIN TONIGHT? IM GOING TO A PUB CALLED THE SWAN OR SOMETHING WITH MY PARENTS FOR ONE DRINK SO PHONE ME IF U CAN,real_sms,0,0,0,0,0,0,0
+ham,Can you click the link I shared in the class group and check the Sunday timetable?,made_up,0,0,0,0,0,1,0
+spam,"You won AED 1,000! Click http://secure-check.example to claim and enter your bank details.",made_up,1,1,0,1,0,1,1
+spam,Sunshine Quiz Wkly Q! Win a top Sony DVD player if u know which country the Algarve is in? Txt ansr to 82277. £1.50 SP:Tyrone,real_sms,0,1,0,1,1,0,0
+spam,ChatNest security alert: new login detected. Click http://account-help.example to verify your password.,made_up,1,0,0,0,0,1,1
+spam,"1000's flirting NOW! Txt GIRL or BLOKE & ur NAME & AGE, eg GIRL ZOE 18 to 8007 to join and get chatting!",real_sms,0,0,1,0,1,0,0
+spam,"HOT LIVE FANTASIES call now 08707509020 Just 20p per min NTT Ltd, PO Box 1327 Croydon CR9 5WB 0870 is a national rate call",real_sms,0,0,1,0,1,0,0
+spam,u r a winner U ave been specially selected 2 receive £1000 cash or a 4* holiday (flights inc) speak to a live operator 2 claim 0871277810710p/min (18 ),real_sms,0,1,0,1,0,1,0
+spam,RGENT! This is the 2nd attempt to contact U!U have WON £1250 CALL 09071512433 b4 050703 T&CsBCM4235WC1N3XX. callcost 150ppm mobilesvary. max£7. 50,real_sms,0,1,0,1,1,0,0
+spam,ShopEasy security alert: new login detected. Click http://verify-now.example to verify your password.,made_up,1,0,1,0,0,1,1
+spam,You will be receiving this week's Triple Echo ringtone shortly. Enjoy it!,real_sms,0,0,0,0,0,0,0
+ham,Actually i deleted my old website..now i m blogging at magicalsongs.blogspot.com,real_sms,1,0,1,0,0,0,0
+spam,"Congrats! 2 mobile 3G Videophones R yours. call 09063458130 now! videochat wid your mates, play java games, Dload polyPH music, noline rentl.",real_sms,0,0,1,0,1,0,0
+ham,I thought slide is enough.,real_sms,0,0,0,0,0,0,0
+spam,You won AED 500! Click http://verify-now.example to claim and enter your bank details.,made_up,1,1,1,1,0,1,1
+spam,Final notice from QuickShip: unpaid fee AED 3.50. Pay now at http://account-help.example or parcel returns.,made_up,1,1,1,1,0,0,0
+ham,I want to see your pretty pussy...,real_sms,0,0,0,0,0,0,0
+ham,K I'll call you when I'm close,real_sms,0,0,0,0,1,0,0
+ham,"Don't forget your bank card, we are going to the mall on Thursday.",made_up,0,0,0,0,0,0,1
+ham,Captain is in our room:),real_sms,0,0,0,0,0,0,0
+spam,"URGENT, IMPORTANT INFORMATION FOR O2 USER. TODAY IS YOUR LUCKY DAY! 2 FIND OUT WHY LOG ONTO HTTP://WWW.URAWINNER.COM THERE IS A FANTASTIC SURPRISE AWAITING FOR YOU",real_sms,1,0,1,0,0,0,0
+spam,Our records indicate u maybe entitled to 5000 pounds in compensation for the Accident you had. To claim 4 free reply with CLAIM to this msg. 2 stop txt STOP,real_sms,0,1,0,0,1,1,0
+spam,"Fantasy Football is back on your TV. Go to Sky Gamestar on Sky Active and play £250k Dream Team. Scoring starts on Saturday, so register now!SKY OPT OUT to 88088",real_sms,0,1,1,1,0,0,0
+spam,Blue Palm Bank: your card is blocked. Click http://secure-check.example and enter your PIN within 24 hours.,made_up,1,0,1,0,0,1,1
+spam,Refund of AED 500 approved. Visit http://parcel-fee.example and submit your card details within 2 hours.,made_up,1,1,0,1,0,1,1
+spam,Your Falcon Trust Bank account will close today. Verify your password at http://verify-now.example,made_up,1,0,1,0,0,0,1
+ham,"Crescent Bank: AED 3.50 was spent on your card. If this was not you, call the number on your card.",made_up,0,1,0,1,1,0,1
+ham,R u over scratching it?,real_sms,0,0,0,0,0,0,0
+ham,I'm sorry. I've joined the league of people that dont keep in touch. You mean a great deal to me. You have been a friend at all times even at great personal cost. Do have a great week.|,real_sms,0,0,0,0,0,0,0
+spam,"Goal! Arsenal 4 (Henry, 7 v Liverpool 2 Henry scores with a simple shot from 6 yards from a pass by Bergkamp to give Arsenal a 2 goal margin after 78 mins.",real_sms,0,0,0,0,0,0,0
+ham,Payment of AED 12 to ChatNest was successful. Ref 828586.,made_up,0,1,0,1,0,0,0
+spam,"SMS SERVICES. for your inclusive text credits, pls goto www.comuk.net login= ***** unsubscribe with STOP. no extra charge. help:08700469649. PO BOX420. IP4 5WE",real_sms,1,0,0,0,1,0,0
+spam,Phony £350 award - Todays Voda numbers ending XXXX are selected to receive a £350 award. If you have a match please call 08712300220 quoting claim code 3100 standard rates app,real_sms,0,1,0,1,1,1,0
+spam,Santa calling! Would your little ones like a call from Santa Xmas Eve? Call 09077818151 to book you time. Calls1.50ppm last 3mins 30s T&C www.santacalling.com,real_sms,1,0,0,0,1,0,0
+ham,Your Blue Palm Bank OTP is 158857. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+ham,"wiskey Brandy Rum Gin Beer Vodka Scotch Shampain Wine ""KUDI""yarasu dhina vaazhthukkal. ..",real_sms,0,0,0,0,0,0,0
+ham,"I noe la... U wana pei bf oso rite... K lor, other days den...",real_sms,0,0,0,0,0,0,0
+spam,Final notice from QuickShip: unpaid fee AED 7. Pay now at http://gift-claim.example or parcel returns.,made_up,1,1,1,1,0,1,0
+ham,We can go 4 e normal pilates after our intro...  ,real_sms,0,0,0,0,0,0,0
+ham,Please ask mummy to call father,real_sms,0,0,0,0,1,0,0
+spam,"Bored of speed dating? Try SPEEDCHAT, txt SPEEDCHAT to 80155, if you don't like em txt SWAP and get a new chatter! Chat80155 POBox36504W45WQ 150p/msg rcd 16",real_sms,0,0,0,0,1,0,0
+spam,QuickShip: your parcel is on hold. Click http://parcel-fee.example to pay AED 25 with your card.,made_up,1,1,0,1,0,1,1
+spam,Ringtone Club: Get the UK singles chart on your mobile each week and choose any top quality ringtone! This message is free of charge.,real_sms,0,1,0,0,0,0,0
+ham,"Crescent Bank: AED 49 was spent on your card. If this was not you, call the number on your card.",made_up,0,1,0,1,1,0,1
+ham,"Nova Bank: AED 7 was spent on your card. If this was not you, call the number on your card.",made_up,0,1,0,1,1,0,1
+spam,"Last Chance! Claim ur £150 worth of discount vouchers today! Text SHOP to 85023 now! SavaMob, offers mobile! T Cs SavaMob POBOX84, M263UZ. £3.00 Sub. 16",real_sms,0,1,1,1,1,1,0
+spam,"New Tones This week include: 1)McFly-All Ab.., 2) Sara Jorge-Shock.. 3) Will Smith-Switch.. To order follow instructions on next message",real_sms,0,0,0,0,0,0,0
+spam,<Forwarded from 21870000>Hi - this is your Mailbox Messaging SMS alert. You have 4 messages. You have 21 matches. Please call back on 09056242159 to retrieve your messages and matches,real_sms,0,0,0,0,1,0,0
+ham,ParcelGo: your parcel 800703 will arrive Thursday. No action is needed.,made_up,0,0,0,0,0,0,0
+spam,Sex up ur mobile with a FREE sexy pic of Jordan! Just text BABE to 88600. Then every wk get a sexy celeb! PocketBabe.co.uk 4 more pics. 16 £3/wk 087016248,real_sms,0,1,0,1,1,0,0
+spam,SMS. ac Sptv: The New Jersey Devils and the Detroit Red Wings play Ice Hockey. Correct or Incorrect? End? Reply END SPTV,real_sms,0,0,0,0,1,0,0
+ham,"Probably, want to pick up more?",real_sms,0,0,0,0,0,0,0
+spam,Your Nova Bank KYC has expired. Send your card number and OTP within 2 hours to avoid blocking.,made_up,0,0,0,0,0,0,1
+spam,07732584351 - Rodger Burns - MSG = We tried to call you re your reply to our sms for a free nokia mobile + free camcorder. Please call now 08000930705 for delivery tomorrow,real_sms,0,1,1,0,1,0,0
+ham,Your StreamBox password was changed successfully. Ref 142517.,made_up,0,0,0,0,0,0,1
+ham,Your Blue Palm Bank OTP is 815745. Do not share it with anyone.,made_up,0,0,0,0,0,0,1
+ham,DesertPost: your parcel 495146 will arrive Saturday. No action is needed.,made_up,0,0,0,0,0,0,0
+ham,"G says you never answer your texts, confirm/deny",real_sms,0,0,0,0,0,0,0
+ham,Lol enjoy role playing much?,real_sms,0,0,0,0,0,0,0
+ham,"Don't forget your bank card, we are going to the mall on Monday.",made_up,0,0,0,0,0,0,1
+spam,WOW! The Boys R Back. TAKE THAT 2007 UK Tour. Win VIP Tickets & pre-book with VIP Club. Txt CLUB to 81303. Trackmarque Ltd info@vipclub4u.,real_sms,0,1,0,0,1,0,0
+spam,"Congratulations! Thanks to a good friend U have WON the £2,000 Xmas prize. 2 claim is easy, just call 08718726971 NOW! Only 10p per minute. BT-national-rate.",real_sms,0,1,1,1,1,1,0
+ham,I HAVE A DATE ON SUNDAY WITH WILL!!,real_sms,0,0,0,0,0,0,0
+ham,Draw va?i dont think so:),real_sms,0,0,0,0,0,0,0
+ham,"Nova Bank: AED 3.50 was spent on your card. If this was not you, call the number on your card.",made_up,0,1,0,1,1,0,1
+spam,New TEXTBUDDY Chat 2 horny guys in ur area 4 just 25p Free 2 receive Search postcode or at gaytextbuddy.com. TXT ONE name to 89693. 08715500022 rpl Stop 2 cnl,real_sms,1,1,0,0,1,0,0
+ham,"I forgot my PIN again, can you come with me to the bank on Sunday?",made_up,0,0,0,0,0,0,1
+ham,Can you click the link I shared in the class group and check the Tuesday timetable?,made_up,0,0,0,0,0,1,0
+spam,"Urgent! Please call 09066612661 from your landline, your complimentary 4* Lux Costa Del Sol holiday or £1000 CASH await collection. ppm 150 SAE T&Cs James 28, EH74RR",real_sms,0,1,1,1,1,0,0
+ham,SO IS TH GOWER MATE WHICH IS WHERE I AM!?! HOW R U MAN? ALL IS GOOD IN WALES ILL B BACK MORROW. C U THIS WK? WHO WAS THE MSG 4?  RANDOM!,real_sms,0,0,0,0,0,0,0
+ham,Payment of AED 25 to PayMate was successful. Ref 256901.,made_up,0,1,0,1,0,0,0
+ham,Lol boo I was hoping for a laugh,real_sms,0,0,0,0,0,0,0
+spam,Your Blue Palm Bank KYC has expired. Send your card number and OTP within 2 hours to avoid blocking.,made_up,0,0,0,0,0,0,1
+ham,Yo you guys ever figure out how much we need for alcohol? Jay and I are trying to figure out how much we can safely spend on weed,real_sms,0,0,0,0,0,0,0
+ham,Do you know when the result.,real_sms,0,0,0,0,0,0,0
+ham,"I forgot my PIN again, can you come with me to the bank on Tuesday?",made_up,0,0,0,0,0,0,1
+ham,"Please verify the project report before Sunday, I sent it to your email.",made_up,0,0,0,0,0,0,1
+ham,Ok lor... Or u wan me go look 4 u?,real_sms,0,0,0,0,0,0,0
+ham,Just haven't decided where yet eh ?,real_sms,0,0,0,0,0,0,0
+ham,Hi Princess! Thank you for the pics. You are very pretty. How are you?,real_sms,0,0,0,0,0,0,0
+ham,Update your face book status frequently :),real_sms,0,0,0,0,0,0,0
+spam,URGENT! Your Mobile number has been awarded a <UKP>2000 prize GUARANTEED. Call 09061790125 from landline. Claim 3030. Valid 12hrs only 150ppm,real_sms,0,1,1,0,1,1,0
+spam,StreamBox security alert: new login detected. Click http://account-help.example to verify your password.,made_up,1,0,0,0,0,1,1
+spam,"You won AED 5,000! Click http://verify-now.example to claim and enter your bank details.",made_up,1,1,1,1,0,1,1
